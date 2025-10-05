@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cdc",
+    "cac",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "tag": "magistuarmory:small_plates/steel"
+    },
+    "b": {
+      "tag": "magistuarmory:chainmails/steel"
+    },
+    "c": {
+      "tag": "c:steel_ingots"
+    },
+    "d": {
+      "item": "magistuarmory:steel_plate"
+    }
+  },
+  "result": {
+    "item": "slavicarmory:late_phrygian_helmet",
+    "count": 1
+  }
+}

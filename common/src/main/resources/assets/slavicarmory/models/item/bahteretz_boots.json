@@ -1,0 +1,7 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "slavicarmory:item/bahteretz_boots",
+        "layer1": "slavicarmory:item/bahteretz_boots_overlay"
+    }
+}

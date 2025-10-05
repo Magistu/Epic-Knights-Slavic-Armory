@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ccc",
+        "csc",
+        "c c"
+    ],
+    "key": {
+        "s": {
+            "tag": "magistuarmory:leather_strips"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_chainmail_leggings",
+        "count": 1
+    }
+}

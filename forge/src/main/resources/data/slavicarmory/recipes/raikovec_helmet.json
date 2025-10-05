@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "pip",
+        "ifi",
+        "ccc"
+    ],
+    "key": {
+        "i": {
+            "tag": "forge:ingots/steel"
+        },
+        "f": {
+            "tag": "magistuarmory:woolen_fabrics"
+        },
+        "p": {
+            "tag": "forge:plates/steel"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:raikovec_helmet",
+        "count": 1
+    }
+}

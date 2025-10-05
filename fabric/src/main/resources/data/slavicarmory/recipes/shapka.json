@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "fff",
+        "www",
+        "   "
+    ],
+    "key": {
+        "w": {
+            "tag": "minecraft:wool"
+        },
+        "f": {
+            "tag": "magistuarmory:woolen_fabrics"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:shapka",
+        "count": 1
+    }
+}

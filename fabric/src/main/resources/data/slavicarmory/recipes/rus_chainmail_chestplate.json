@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "cgc",
+        "ccc",
+        " c "
+    ],
+    "key": {
+        "g": {
+            "item": "slavicarmory:rus_gambeson"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_chainmail_chestplate",
+        "count": 1
+    }
+}

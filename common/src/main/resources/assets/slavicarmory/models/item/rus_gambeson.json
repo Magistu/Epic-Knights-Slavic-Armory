@@ -1,0 +1,7 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "slavicarmory:item/rus_gambeson",
+        "layer1": "slavicarmory:item/rus_gambeson_overlay"
+    }
+}

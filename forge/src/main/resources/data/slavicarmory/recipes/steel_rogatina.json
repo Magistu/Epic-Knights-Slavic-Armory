@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "  n",
+        " i ",
+        "p  "
+    ],
+    "key": {
+        "p": {
+            "tag": "magistuarmory:poles"
+		},
+        "i": {
+            "tag": "forge:ingots/steel"
+        },
+        "n": {
+            "tag": "forge:nuggets/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:steel_rogatina",
+        "count": 1
+    }
+}

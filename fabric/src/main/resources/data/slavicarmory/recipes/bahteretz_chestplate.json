@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ppp",
+        "pgp",
+        "ppp"
+    ],
+    "key": {
+        "g": {
+            "item": "slavicarmory:rus_chainmail_chestplate"
+        },
+        "p": {
+            "tag": "magistuarmory:small_plates/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:bahteretz_chestplate",
+        "count": 1
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "iii",
+        "ini",
+        "lll"
+    ],
+    "key": {
+        "i": {
+            "tag": "c:steel_ingots"
+        },
+        "n": {
+            "tag": "c:steel_nuggets"
+        },
+        "l": {
+            "tag": "magistuarmory:lamellar_rows/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:ozernoe_helmet",
+        "count": 1
+    }
+}

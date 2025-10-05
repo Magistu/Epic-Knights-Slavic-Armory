@@ -1,0 +1,6 @@
+{
+  "parent": "slavicarmory:item/steel_rogatina_blocking",
+  "textures": {
+    "layer0": "slavicarmory:item/steel_winged_rogatina"
+  }
+}

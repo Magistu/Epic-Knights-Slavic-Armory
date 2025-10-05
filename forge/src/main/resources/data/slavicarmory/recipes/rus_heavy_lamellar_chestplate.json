@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "p p",
+        "sgs",
+        "   "
+    ],
+    "key": {
+        "g": {
+            "item": "slavicarmory:lamellar_mail_chestplate"
+        },
+        "s": {
+            "tag": "magistuarmory:lamellar_rows/steel"
+		},
+        "p": {
+            "tag": "forge:plates/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_heavy_lamellar_chestplate",
+        "count": 1
+    }
+}

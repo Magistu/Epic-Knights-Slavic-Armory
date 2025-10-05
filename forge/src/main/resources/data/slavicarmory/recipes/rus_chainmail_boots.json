@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ccc",
+        "p p",
+        "l l"
+    ],
+    "key": {
+        "l": {
+            "tag": "forge:leather"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+		},
+        "p": {
+            "tag": "magistuarmory:small_plates/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_chainmail_boots",
+        "count": 1
+    }
+}

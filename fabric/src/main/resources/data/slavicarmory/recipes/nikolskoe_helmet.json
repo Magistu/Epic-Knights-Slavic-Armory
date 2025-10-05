@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ppp",
+        "pip",
+        "c c"
+    ],
+    "key": {
+        "i": {
+            "tag": "c:steel_ingots"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        },
+        "p": {
+            "tag": "c:steel_plates"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:nikolskoe_helmet",
+        "count": 1
+    }
+}

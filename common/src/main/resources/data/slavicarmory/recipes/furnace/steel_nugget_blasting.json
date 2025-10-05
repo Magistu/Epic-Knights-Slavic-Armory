@@ -1,0 +1,170 @@
+{
+    "type": "minecraft:blasting",
+    "ingredient": [
+        {
+            "item": "slavicarmory:steel_rus_axe"
+        },
+        {
+            "item": "slavicarmory:steel_bardiche"
+        },
+        {
+            "item": "slavicarmory:steel_rogatina"
+        },
+        {
+            "item": "slavicarmory:steel_winged_rogatina"
+        },
+        {
+            "item": "slavicarmory:steel_rus_sword"
+        },
+        {
+            "item": "slavicarmory:erikhonka"
+        },
+        {
+            "item": "slavicarmory:gilded_erikhonka"
+        },
+        {
+            "item": "slavicarmory:late_phrygian_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_late_phrygian_helmet"
+        },
+        {
+            "item": "slavicarmory:byzantine_lamellar_chestplate"
+        },
+        {
+            "item": "slavicarmory:gilded_byzantine_lamellar_chestplate"
+        },
+        {
+            "item": "slavicarmory:byzantine_scale_chestplate"
+        },
+        {
+            "item": "slavicarmory:gilded_byzantine_scale_chestplate"
+        },
+        {
+            "item": "slavicarmory:varangian_guard_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_shater_helmet"
+        },
+        {
+            "item": "slavicarmory:shater_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_raikovec_helmet"
+        },
+        {
+            "item": "slavicarmory:raikovec_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_nikolskoe_helmet"
+        },
+        {
+            "item": "slavicarmory:nikolskoe_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_andreevski_helmet"
+        },
+        {
+            "item": "slavicarmory:andreevski_helmet"
+        },
+        {
+            "item": "slavicarmory:varangian_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_eastern_kettlehat"
+        },
+        {
+            "item": "slavicarmory:eastern_kettlehat"
+        },
+        {
+            "item": "slavicarmory:gilded_gnezdovo_helmet"
+        },
+        {
+            "item": "slavicarmory:gnezdovo_helmet"
+        },
+        {
+            "item": "slavicarmory:ozernoe_helmet"
+        },
+        {
+            "item": "slavicarmory:gilded_tagancha_helmet"
+        },
+        {
+            "item": "slavicarmory:tagancha_helmet"
+        },
+        {
+            "item": "slavicarmory:shapka"
+        },
+        {
+            "item": "slavicarmory:rus_chainmail_coif"
+        },
+        {
+            "item": "slavicarmory:rus_chainmail_chestplate"
+        },
+        {
+            "item": "slavicarmory:rus_chainmail_leggings"
+        },
+        {
+            "item": "slavicarmory:rus_chainmail_boots"
+        },
+        {
+            "item": "slavicarmory:bulgar_helmet"
+        },
+        {
+            "item": "slavicarmory:bahteretz_chestplate"
+        },
+        {
+            "item": "slavicarmory:bahteretz_boots"
+        },
+        {
+            "item": "slavicarmory:gilded_bahteretz_chestplate"
+        },
+        {
+            "item": "slavicarmory:kuyak_chestplate"
+        },
+        {
+            "item": "slavicarmory:kuyak_breastplate"
+        },
+        {
+            "item": "slavicarmory:lamellar_mail_chestplate"
+        },
+        {
+            "item": "slavicarmory:lamellar_mail_boots"
+        },
+        {
+            "item": "slavicarmory:gilded_lamellar_mail_chestplate"
+        },
+        {
+            "item": "slavicarmory:rus_scale_chestplate"
+        },
+        {
+            "item": "slavicarmory:rus_scale_boots"
+        },
+        {
+            "item": "slavicarmory:gilded_rus_scale_chestplate"
+        },
+        {
+            "item": "slavicarmory:gilded_rus_scale_boots"
+        },
+        {
+            "item": "slavicarmory:rus_heavy_lamellar_chestplate"
+        },
+        {
+            "item": "slavicarmory:rus_heavy_lamellar_boots"
+        },
+        {
+            "item": "slavicarmory:gilded_rus_heavy_lamellar_chestplate"
+        },
+        {
+            "item": "slavicarmory:gilded_rus_heavy_lamellar_boots"
+        },
+        {
+            "item": "slavicarmory:rus_gambeson"
+        },
+        {
+            "item": "slavicarmory:rus_gambeson_boots"
+        }
+    ],
+    "result": "magistuarmory:steel_nugget",
+    "experience": 0.1,
+    "cookingtime": 100
+}

@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ii ",
+        "is ",
+        " h "
+    ],
+    "key": {
+        "h": {
+            "tag": "magistuarmory:hilts"
+		},
+        "i": {
+            "tag": "c:steel_ingots"
+			},
+        "s": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:steel_rus_axe",
+        "count": 1
+    }
+}

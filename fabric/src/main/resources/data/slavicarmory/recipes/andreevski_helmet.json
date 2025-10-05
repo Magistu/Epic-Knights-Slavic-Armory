@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "pip",
+        "ifi",
+        "c c"
+    ],
+    "key": {
+        "i": {
+            "tag": "c:steel_ingots"
+        },
+        "f": {
+            "tag": "magistuarmory:woolen_fabrics"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        },
+        "p": {
+            "tag": "c:steel_plates"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:andreevski_helmet",
+        "count": 1
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "slavicarmory:item/gilded_byzantine_scale_boots",
+        "layer1": "slavicarmory:item/gilded_byzantine_scale_boots_overlay"
+    }
+}

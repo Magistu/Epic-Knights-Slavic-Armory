@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "c c",
+        "scs",
+        "ccc"
+    ],
+    "key": {
+        "c": {
+            "tag": "magistuarmory:lamellar_rows/steel"
+        },
+        "s": {
+            "tag": "magistuarmory:leather_strips"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:lamellar_mail_breastplate",
+        "count": 1
+    }
+}

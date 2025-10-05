@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "pgp",
+        "plp",
+        "   "
+    ],
+    "key": {
+        "g": {
+            "item": "slavicarmory:rus_chainmail_chestplate"
+        },
+        "p": {
+            "tag": "forge:plates/steel"
+		},
+        "l": {
+            "item": "minecraft:leather_chestplate"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:kuyak_chestplate",
+        "count": 1
+    }
+}
