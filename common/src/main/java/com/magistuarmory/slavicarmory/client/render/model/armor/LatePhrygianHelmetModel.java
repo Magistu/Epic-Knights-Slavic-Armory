@@ -14,9 +14,9 @@ public class LatePhrygianHelmetModel
 		MeshDefinition meshdefinition = new MeshDefinition();
 		PartDefinition partdefinition = meshdefinition.getRoot();
 
-		PartDefinition head = partdefinition.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 0).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(1.0F))
-				.texOffs(0, 16).addBox(-3.0F, -10.55F, -3.0F, 6.0F, 9.0F, 6.0F, new CubeDeformation(0.8F))
-				.texOffs(24, 0).mirror().addBox(-1.0F, -12.35F, -3.5F, 2.0F, 2.0F, 5.0F, new CubeDeformation(0.27F)).mirror(false), PartPose.offset(0.0F, -1.0F, 0.0F));
+		PartDefinition head = partdefinition.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 0).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.6F))
+				.texOffs(0, 16).addBox(-3.0F, -10.25F, -3.0F, 6.0F, 9.0F, 6.0F, new CubeDeformation(0.6F))
+				.texOffs(24, 0).mirror().addBox(-1.0F, -11.8F, -3.5F, 2.0F, 2.0F, 5.0F, new CubeDeformation(0.2F)).mirror(false), PartPose.offset(0.0F, -1.0F, 0.0F));
 		partdefinition.addOrReplaceChild("hat", CubeListBuilder.create(), PartPose.ZERO);
 		partdefinition.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.ZERO);
 		partdefinition.addOrReplaceChild("right_arm", CubeListBuilder.create(), PartPose.ZERO);
