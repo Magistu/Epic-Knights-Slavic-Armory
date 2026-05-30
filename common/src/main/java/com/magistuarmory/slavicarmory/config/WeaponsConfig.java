@@ -1,119 +1,26 @@
 package com.magistuarmory.slavicarmory.config;
 
+import com.magistuarmory.item.WeaponType;
 import me.shedaniel.autoconfig.ConfigData;
 import me.shedaniel.autoconfig.annotation.Config;
 import me.shedaniel.autoconfig.annotation.ConfigEntry;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
+
 @Config(name = "weapons")
-public class WeaponsConfig implements ConfigData
-{
+public class WeaponsConfig implements ConfigData {
+
     @ConfigEntry.Gui.CollapsibleObject
-    public RusAxeConfig rusAxe;
-    @ConfigEntry.Gui.CollapsibleObject
-    public BardicheConfig bardiche;
-    @ConfigEntry.Gui.CollapsibleObject
-    public RogatinaConfig rogatina;
-    @ConfigEntry.Gui.CollapsibleObject
-    public WingedRogatinaConfig wingedRogatina;
-    @ConfigEntry.Gui.CollapsibleObject
-    public RusSwordConfig rusSword;
+    private Map<String, WeaponType> meleeWeapons = new LinkedHashMap<>() {{
+        put("rusAxe", WeaponType.of(4.80f, 1.05f, 0.00f, 0.02f, 2.3f, 0, true));
+        put("bardiche", WeaponType.of(7.40f, 0.80f, 1.00f, 0.05f, 3.5f, 0, true, 2, 3.00f, true, false, false));
+        put("rogatina", WeaponType.of(3.00f, 1.17f, 1.60f, 0.00f, 2.4f, 0, true, 1, 5.00f, true, false, false));
+        put("wingedRogatina", WeaponType.of(3.10f, 1.10f, 1.60f, 0.00f, 2.5f, 0, true, 1, 6.00f, true, false, false));
+        put("rusSword", WeaponType.of(3.50f, 1.60f, 0.00f, 0.00f, 1.1f, 0, true));
+    }};
 
-    public WeaponsConfig() {
-        this.rusAxe = new RusAxeConfig();
-        this.bardiche = new BardicheConfig();
-        this.rogatina = new RogatinaConfig();
-        this.wingedRogatina = new WingedRogatinaConfig();
-        this.rusSword = new RusSwordConfig();
-    }
-
-    public static class RusAxeConfig
-    {
-        @ConfigEntry.Gui.RequiresRestart
-        public boolean enabled;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackDamage;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackSpeed;
-        @ConfigEntry.Gui.RequiresRestart
-        public float bonusAttackReach;
-
-        public RusAxeConfig() {
-            this.enabled = true;
-            this.baseAttackDamage = 4.80f;
-            this.baseAttackSpeed = 1.05f;
-            this.bonusAttackReach = 0.00f;
-        }
-    }
-    public static class BardicheConfig
-    {
-        @ConfigEntry.Gui.RequiresRestart
-        public boolean enabled;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackDamage;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackSpeed;
-        @ConfigEntry.Gui.RequiresRestart
-        public float bonusAttackReach;
-
-        public BardicheConfig() {
-            this.enabled = true;
-            this.baseAttackDamage = 7.40f;
-            this.baseAttackSpeed = 0.80f;
-            this.bonusAttackReach = 1.00f;
-        }
-    }
-    public static class RogatinaConfig
-    {
-        @ConfigEntry.Gui.RequiresRestart
-        public boolean enabled;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackDamage;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackSpeed;
-        @ConfigEntry.Gui.RequiresRestart
-        public float bonusAttackReach;
-
-        public RogatinaConfig() {
-            this.enabled = true;
-            this.baseAttackDamage = 3.00f;
-            this.baseAttackSpeed = 1.17f;
-            this.bonusAttackReach = 1.60f;
-        }
-    }
-    public static class WingedRogatinaConfig
-    {
-        @ConfigEntry.Gui.RequiresRestart
-        public boolean enabled;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackDamage;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackSpeed;
-        @ConfigEntry.Gui.RequiresRestart
-        public float bonusAttackReach;
-
-        public WingedRogatinaConfig() {
-            this.enabled = true;
-            this.baseAttackDamage = 3.10f;
-            this.baseAttackSpeed = 1.10f;
-            this.bonusAttackReach = 1.60f;
-        }
-    }
-    public static class RusSwordConfig
-    {
-        @ConfigEntry.Gui.RequiresRestart
-        public boolean enabled;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackDamage;
-        @ConfigEntry.Gui.RequiresRestart
-        public float baseAttackSpeed;
-        @ConfigEntry.Gui.RequiresRestart
-        public float bonusAttackReach;
-
-        public RusSwordConfig() {
-            this.enabled = true;
-            this.baseAttackDamage = 3.50f;
-            this.baseAttackSpeed = 1.60f;
-            this.bonusAttackReach = 0.00f;
-        }
+    public WeaponType getMelee(String name) {
+        return meleeWeapons.get(name);
     }
 }
