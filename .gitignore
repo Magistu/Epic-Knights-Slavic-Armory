@@ -17,3 +17,9 @@ classes/
 .vscode
 .settings
 *.launch
+
+forge/run/**
+neoforge/run/**
+fabric/run/**
+
+CHANGELOG.md

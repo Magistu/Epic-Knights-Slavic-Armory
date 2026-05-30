@@ -3,6 +3,7 @@ package com.magistuarmory.slavicarmory;
 import com.magistuarmory.slavicarmory.client.render.model.AddonModels;
 import com.magistuarmory.slavicarmory.config.AddonConfig;
 import com.magistuarmory.slavicarmory.item.AddonItems;
+import com.magistuarmory.slavicarmory.item.armor.AddonArmorTypes;
 import com.magistuarmory.slavicarmory.misc.AddonCreativeTabs;
 import dev.architectury.platform.Platform;
 import me.shedaniel.autoconfig.AutoConfig;
@@ -26,6 +27,7 @@ public class EpicKnightsSlavicArmory
 		System.out.println("Hello from Epic Knights Addon init!");
 		AddonItems.INSTANCE.init();
 		AddonCreativeTabs.init();
+		AddonArmorTypes.init();
 		if (Platform.getEnv() == EnvType.CLIENT)
 			AddonModels.INSTANCE.init(AddonItems.INSTANCE);
 	}

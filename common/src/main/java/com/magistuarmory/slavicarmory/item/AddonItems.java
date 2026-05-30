@@ -1,5 +1,6 @@
 package com.magistuarmory.slavicarmory.item;
 
+import com.magistuarmory.item.armor.DyeableMedievalArmorItem;
 import com.magistuarmory.slavicarmory.EpicKnightsSlavicArmory;
 import com.magistuarmory.slavicarmory.item.armor.AddonArmorTypes;
 import com.magistuarmory.api.item.ModItemsProvider;
@@ -32,22 +33,22 @@ public class AddonItems extends ModItemsProvider
 
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_LATE_PHRYGIAN_HELMET = INSTANCE.addMedievalArmorItem("gilded_late_phrygian_helmet", AddonArmorTypes.GILDED_LATE_PHRYGIAN_HELMET, ArmorItem.Type.HELMET, new Item.Properties());
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> BYZANTINE_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("byzantine_lamellar_chestplate", AddonArmorTypes.BYZANTINE_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> BYZANTINE_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("byzantine_lamellar_chestplate", AddonArmorTypes.BYZANTINE_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_BYZANTINE_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_byzantine_lamellar_chestplate", AddonArmorTypes.GILDED_BYZANTINE_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_BYZANTINE_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_byzantine_lamellar_chestplate", AddonArmorTypes.GILDED_BYZANTINE_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> BYZANTINE_SCALE_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("byzantine_scale_chestplate", AddonArmorTypes.BYZANTINE_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> BYZANTINE_SCALE_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("byzantine_scale_chestplate", AddonArmorTypes.BYZANTINE_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_BYZANTINE_SCALE_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_byzantine_scale_chestplate", AddonArmorTypes.GILDED_BYZANTINE_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_BYZANTINE_SCALE_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_byzantine_scale_chestplate", AddonArmorTypes.GILDED_BYZANTINE_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
 
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> VARANGIAN_GUARD_HELMET = INSTANCE.addMedievalArmorItem("varangian_guard_helmet", AddonArmorTypes.VARANGIAN_GUARD_HELMET, ArmorItem.Type.HELMET, new Item.Properties());
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> KAFTAN = INSTANCE.addDyeableMedievalArmorItem("kaftan", AddonArmorTypes.KAFTAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> KAFTAN_BOOTS = INSTANCE.addDyeableMedievalArmorItem("kaftan_boots", AddonArmorTypes.KAFTAN, ArmorItem.Type.BOOTS, new Item.Properties(), 0xFFFFFF);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> KAFTAN = INSTANCE.addDyeableMedievalArmorItem("kaftan", AddonArmorTypes.KAFTAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 0xFFFFFF);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> KAFTAN_BOOTS = INSTANCE.addDyeableMedievalArmorItem("kaftan_boots", AddonArmorTypes.KAFTAN, ArmorItem.Type.BOOTS, new Item.Properties(), 0xFFFFFF);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> YUSHMAN_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("yushman_chestplate", AddonArmorTypes.YUSHMAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> YUSHMAN_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("yushman_chestplate", AddonArmorTypes.YUSHMAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_YUSHMAN_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_yushman_chestplate", AddonArmorTypes.GILDED_YUSHMAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_YUSHMAN_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_yushman_chestplate", AddonArmorTypes.GILDED_YUSHMAN, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_SHATER_HELMET = INSTANCE.addMedievalArmorItem("gilded_shater_helmet", AddonArmorTypes.GILDED_SHATER_HELMET, ArmorItem.Type.HELMET, new Item.Properties());
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> SHATER_HELMET = INSTANCE.addMedievalArmorItem("shater_helmet", AddonArmorTypes.SHATER_HELMET, ArmorItem.Type.HELMET, new Item.Properties());
@@ -69,23 +70,23 @@ public class AddonItems extends ModItemsProvider
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> BULGAR_HELMET = INSTANCE.addMedievalArmorItem("bulgar_helmet", AddonArmorTypes.BULGAR, ArmorItem.Type.HELMET, new Item.Properties());
 	
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_CHAINMAIL_COIF = INSTANCE.addMedievalArmorItem("rus_chainmail_coif", AddonArmorTypes.RUS_CHAINMAIL, ArmorItem.Type.HELMET, new Item.Properties());
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_CHAINMAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("rus_chainmail_chestplate", AddonArmorTypes.RUS_CHAINMAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> RUS_CHAINMAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("rus_chainmail_chestplate", AddonArmorTypes.RUS_CHAINMAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_CHAINMAIL_LEGGINGS = INSTANCE.addMedievalArmorItem("rus_chainmail_leggings", AddonArmorTypes.RUS_CHAINMAIL, ArmorItem.Type.LEGGINGS, new Item.Properties());
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_CHAINMAIL_BOOTS = INSTANCE.addMedievalArmorItem("rus_chainmail_boots", AddonArmorTypes.RUS_CHAINMAIL, ArmorItem.Type.BOOTS, new Item.Properties());
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> BAHTERETZ = INSTANCE.addDyeableMedievalArmorItem("bahteretz_chestplate", AddonArmorTypes.BAHTERETZ, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> BAHTERETZ_BOOTS = INSTANCE.addDyeableMedievalArmorItem("bahteretz_boots", AddonArmorTypes.BAHTERETZ, ArmorItem.Type.BOOTS, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> BAHTERETZ = INSTANCE.addDyeableMedievalArmorItem("bahteretz_chestplate", AddonArmorTypes.BAHTERETZ, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> BAHTERETZ_BOOTS = INSTANCE.addDyeableMedievalArmorItem("bahteretz_boots", AddonArmorTypes.BAHTERETZ, ArmorItem.Type.BOOTS, new Item.Properties(), -4280691);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_BAHTERETZ = INSTANCE.addDyeableMedievalArmorItem("gilded_bahteretz_chestplate", AddonArmorTypes.GILDED_BAHTERETZ, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_BAHTERETZ = INSTANCE.addDyeableMedievalArmorItem("gilded_bahteretz_chestplate", AddonArmorTypes.GILDED_BAHTERETZ, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> KUYAK = INSTANCE.addDyeableMedievalArmorItem("kuyak_chestplate", AddonArmorTypes.KUYAK, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> KUYAK = INSTANCE.addDyeableMedievalArmorItem("kuyak_chestplate", AddonArmorTypes.KUYAK, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> KUYAK_BREASTPLATE = INSTANCE.addMedievalArmorItem("kuyak_breastplate", AddonArmorTypes.KUYAK_BREASTPLATE, ArmorItem.Type.CHESTPLATE, new Item.Properties());
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> LAMELLAR_MAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("lamellar_mail_chestplate", AddonArmorTypes.LAMELLAR_MAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> LAMELLAR_MAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("lamellar_mail_chestplate", AddonArmorTypes.LAMELLAR_MAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> LAMELLAR_MAIL_BOOTS = INSTANCE.addMedievalArmorItem("lamellar_mail_boots", AddonArmorTypes.LAMELLAR_MAIL, ArmorItem.Type.BOOTS, new Item.Properties());
 	
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_LAMELLAR_MAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_lamellar_mail_chestplate", AddonArmorTypes.GILDED_LAMELLAR_MAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_LAMELLAR_MAIL_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_lamellar_mail_chestplate", AddonArmorTypes.GILDED_LAMELLAR_MAIL, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
 	
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_SCALE_CHESTPLATE = INSTANCE.addMedievalArmorItem("rus_scale_chestplate", AddonArmorTypes.RUS_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties());
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_SCALE_BOOTS = INSTANCE.addMedievalArmorItem("rus_scale_boots", AddonArmorTypes.RUS_SCALE, ArmorItem.Type.BOOTS, new Item.Properties());
@@ -93,19 +94,19 @@ public class AddonItems extends ModItemsProvider
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_RUS_SCALE_CHESTPLATE = INSTANCE.addMedievalArmorItem("gilded_rus_scale_chestplate", AddonArmorTypes.GILDED_RUS_SCALE, ArmorItem.Type.CHESTPLATE, new Item.Properties());
 	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_RUS_SCALE_BOOTS = INSTANCE.addMedievalArmorItem("gilded_rus_scale_boots", AddonArmorTypes.GILDED_RUS_SCALE, ArmorItem.Type.BOOTS, new Item.Properties());
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_HEAVY_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("rus_heavy_lamellar_chestplate", AddonArmorTypes.RUS_HEAVY_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_HEAVY_LAMELLAR_BOOTS = INSTANCE.addDyeableMedievalArmorItem("rus_heavy_lamellar_boots", AddonArmorTypes.RUS_HEAVY_LAMELLAR, ArmorItem.Type.BOOTS, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> RUS_HEAVY_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("rus_heavy_lamellar_chestplate", AddonArmorTypes.RUS_HEAVY_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> RUS_HEAVY_LAMELLAR_BOOTS = INSTANCE.addDyeableMedievalArmorItem("rus_heavy_lamellar_boots", AddonArmorTypes.RUS_HEAVY_LAMELLAR, ArmorItem.Type.BOOTS, new Item.Properties(), 11546150);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_RUS_HEAVY_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_rus_heavy_lamellar_chestplate", AddonArmorTypes.GILDED_RUS_HEAVY_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> GILDED_RUS_HEAVY_LAMELLAR_BOOTS = INSTANCE.addDyeableMedievalArmorItem("gilded_rus_heavy_lamellar_boots", AddonArmorTypes.GILDED_RUS_HEAVY_LAMELLAR, ArmorItem.Type.BOOTS, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_RUS_HEAVY_LAMELLAR_CHESTPLATE = INSTANCE.addDyeableMedievalArmorItem("gilded_rus_heavy_lamellar_chestplate", AddonArmorTypes.GILDED_RUS_HEAVY_LAMELLAR, ArmorItem.Type.CHESTPLATE, new Item.Properties(), 11546150);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> GILDED_RUS_HEAVY_LAMELLAR_BOOTS = INSTANCE.addDyeableMedievalArmorItem("gilded_rus_heavy_lamellar_boots", AddonArmorTypes.GILDED_RUS_HEAVY_LAMELLAR, ArmorItem.Type.BOOTS, new Item.Properties(), 11546150);
 
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> SHAPKA = INSTANCE.addDyeableMedievalArmorItem("shapka", AddonArmorTypes.SHAPKA, ArmorItem.Type.HELMET, new Item.Properties(), 8606770);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_GAMBESON = INSTANCE.addDyeableMedievalArmorItem("rus_gambeson", AddonArmorTypes.RUS_GAMBESON, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
-	public static final @Nullable RegistrySupplier<MedievalArmorItem> RUS_GAMBESON_BOOTS = INSTANCE.addDyeableMedievalArmorItem("rus_gambeson_boots", AddonArmorTypes.RUS_GAMBESON, ArmorItem.Type.BOOTS, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> SHAPKA = INSTANCE.addDyeableMedievalArmorItem("shapka", AddonArmorTypes.SHAPKA, ArmorItem.Type.HELMET, new Item.Properties(), 8606770);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> RUS_GAMBESON = INSTANCE.addDyeableMedievalArmorItem("rus_gambeson", AddonArmorTypes.RUS_GAMBESON, ArmorItem.Type.CHESTPLATE, new Item.Properties(), -4280691);
+	public static final @Nullable RegistrySupplier<DyeableMedievalArmorItem> RUS_GAMBESON_BOOTS = INSTANCE.addDyeableMedievalArmorItem("rus_gambeson_boots", AddonArmorTypes.RUS_GAMBESON, ArmorItem.Type.BOOTS, new Item.Properties(), -4280691);
 
 	//Decorations
-	public static final RegistrySupplier<DyeableArmorDecorationItem> VARANGIAN_BRA_DECORATION = INSTANCE.addDyeableArmorDecorationItem("varangian_bra_decoration", () -> new DyeableArmorDecorationItem(new ResourceLocation(EpicKnightsSlavicArmory.ID, "varangian_bra"), new Item.Properties(), ArmorItem.Type.CHESTPLATE, 11546150));
-	public static final RegistrySupplier<DyeableArmorDecorationItem> BELT_DECORATION = INSTANCE.addDyeableArmorDecorationItem("belt_decoration", () -> new DyeableArmorDecorationItem(new ResourceLocation(EpicKnightsSlavicArmory.ID, "belt"), new Item.Properties(), ArmorItem.Type.CHESTPLATE, 11546150));
+	public static final RegistrySupplier<DyeableArmorDecorationItem> VARANGIAN_BRA_DECORATION = INSTANCE.addDyeableArmorDecorationItem("varangian_bra_decoration", () -> new DyeableArmorDecorationItem(ResourceLocation.fromNamespaceAndPath(EpicKnightsSlavicArmory.ID, "varangian_bra"), new Item.Properties(), ArmorItem.Type.CHESTPLATE, 11546150));
+	public static final RegistrySupplier<DyeableArmorDecorationItem> BELT_DECORATION = INSTANCE.addDyeableArmorDecorationItem("belt_decoration", () -> new DyeableArmorDecorationItem(ResourceLocation.fromNamespaceAndPath(EpicKnightsSlavicArmory.ID, "belt"), new Item.Properties(), ArmorItem.Type.CHESTPLATE, 11546150));
 	public static final RegistrySupplier<WearableArmorDecorationItem> RUS_CHAINMAIL_HOOD_DECORATION = INSTANCE.addWearableArmorDecorationItem("rus_chainmail_hood_decoration", AddonArmorTypes.RUS_CHAINMAIL_HOOD, ArmorItem.Type.CHESTPLATE, new Item.Properties());
 
 	public AddonItems()
