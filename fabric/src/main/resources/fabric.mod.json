@@ -17,7 +17,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.magistuarmory.addon.fabric.EpicKnightsAddonFabric"
+      "com.magistuarmory.slavicarmory.fabric.EpicKnightsSlavicArmoryFabric"
     ]
   },
   "depends": {
