@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " n ",
+        " s ",
+        " n "
+    ],
+    "key": {
+        "s": {
+            "item": "magistuarmory:steel_shortsword"
+		},
+        "n": {
+            "tag": "c:nuggets/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:steel_rus_sword",
+        "count": 1
+    }
+}

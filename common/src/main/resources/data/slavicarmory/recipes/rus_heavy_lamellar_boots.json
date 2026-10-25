@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "r r",
+        "r r",
+        "l l"
+    ],
+    "key": {
+        "l": {
+            "item": "minecraft:leather"
+			},
+        "r": {
+            "tag": "magistuarmory:lamellar_rows/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_heavy_lamellar_boots",
+        "count": 1
+    }
+}

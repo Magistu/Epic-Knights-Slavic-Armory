@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "iii",
+        "ini",
+        "ccc"
+    ],
+    "key": {
+        "i": {
+            "tag": "c:ingots/steel"
+        },
+        "n": {
+            "tag": "c:nuggets/gold"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:bulgar_helmet",
+        "count": 1
+    }
+}

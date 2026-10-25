@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "pip",
+        "pfp",
+        "ccc"
+    ],
+    "key": {
+        "i": {
+            "tag": "c:ingots/steel"
+        },
+        "f": {
+            "tag": "magistuarmory:woolen_fabrics"
+        },
+        "c": {
+            "tag": "magistuarmory:chainmails/steel"
+        },
+        "p": {
+            "tag": "c:plates/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:shater_helmet",
+        "count": 1
+    }
+}

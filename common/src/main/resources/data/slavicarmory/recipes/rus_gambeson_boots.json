@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "f f",
+        "f f",
+        "l l"
+    ],
+    "key": {
+        "l": {
+            "item": "minecraft:leather"
+			},
+        "f": {
+            "tag": "magistuarmory:woolen_fabrics"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_gambeson_boots",
+        "count": 1
+    }
+}

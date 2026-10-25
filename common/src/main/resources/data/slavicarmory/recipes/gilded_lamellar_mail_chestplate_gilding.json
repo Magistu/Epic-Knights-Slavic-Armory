@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:smithing_transform",
+    "base": {
+        "item": "slavicarmory:lamellar_mail_chestplate"
+    },
+    "addition": {
+        "tag": "c:ingots/gold"
+    },
+    "result": {
+        "item": "slavicarmory:gilded_lamellar_mail_chestplate",
+        "count": 1
+    },
+    "template": {
+        "item": "magistuarmory:gilding_template"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:smithing_transform",
+    "base": {
+        "item": "slavicarmory:erikhonka"
+    },
+    "addition": {
+        "tag": "c:ingots/gold"
+    },
+    "result": {
+        "item": "slavicarmory:gilded_erikhonka",
+        "count": 1
+    },
+    "template": {
+        "item": "magistuarmory:gilding_template"
+    }
+}

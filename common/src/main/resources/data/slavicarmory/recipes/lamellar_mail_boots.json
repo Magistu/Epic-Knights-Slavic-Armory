@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "l l",
+        "ppp",
+        "l l"
+    ],
+    "key": {
+        "l": {
+            "item": "minecraft:leather"
+		},
+        "p": {
+            "tag": "magistuarmory:small_plates/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:lamellar_mail_boots",
+        "count": 1
+    }
+}

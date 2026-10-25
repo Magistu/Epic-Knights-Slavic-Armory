@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:smithing_transform",
+    "base": {
+        "item": "slavicarmory:raikovec_helmet"
+    },
+    "addition": {
+        "tag": "c:ingots/gold"
+    },
+    "result": {
+        "item": "slavicarmory:gilded_raikovec_helmet",
+        "count": 1
+    },
+    "template": {
+        "item": "magistuarmory:gilding_template"
+    }
+}

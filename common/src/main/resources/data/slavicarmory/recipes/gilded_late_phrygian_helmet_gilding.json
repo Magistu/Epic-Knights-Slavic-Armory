@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:smithing_transform",
+    "base": {
+        "item": "slavicarmory:late_phrygian_helmet"
+    },
+    "addition": {
+        "tag": "c:ingots/gold"
+    },
+    "result": {
+        "item": "slavicarmory:gilded_late_phrygian_helmet",
+        "count": 1
+    },
+    "template": {
+        "item": "magistuarmory:gilding_template"
+    }
+}

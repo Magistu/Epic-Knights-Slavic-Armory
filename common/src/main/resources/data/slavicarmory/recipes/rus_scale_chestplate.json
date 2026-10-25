@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "sgs",
+        "sps",
+        "sss"
+    ],
+    "key": {
+        "g": {
+            "item": "minecraft:leather_chestplate"
+        },
+        "p": {
+            "tag": "c:plates/steel"
+		},
+        "s": {
+            "tag": "magistuarmory:lamellar_rows/steel"
+        }
+    },
+    "result": {
+        "item": "slavicarmory:rus_scale_chestplate",
+        "count": 1
+    }
+}
