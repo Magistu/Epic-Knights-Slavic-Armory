@@ -3,8 +3,10 @@ plugins {
     id "com.hypherionmc.modutils.modpublisher" version "2.1.8"
 }
 
+def commonAccessWidener = rootProject.file("common/src/main/resources/magistuarmoryaddon.accesswidener")
+
 loom {
-    accessWidenerPath = project(":common").loom.accessWidenerPath
+    accessWidenerPath = commonAccessWidener
 }
 
 architectury {

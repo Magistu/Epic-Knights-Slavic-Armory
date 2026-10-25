@@ -10,8 +10,10 @@ architectury {
     fabric()
 }
 
+def commonAccessWidener = rootProject.file("common/src/main/resources/magistuarmoryaddon.accesswidener")
+
 loom {
-    accessWidenerPath = project(":common").loom.accessWidenerPath
+    accessWidenerPath = commonAccessWidener
 }
 
 configurations {

@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "slavicarmory:byzantine_lamellar_chestplate",
+    "slavicarmory:gilded_byzantine_lamellar_chestplate",
+    "slavicarmory:byzantine_scale_chestplate",
+    "slavicarmory:gilded_byzantine_scale_chestplate",
+    "slavicarmory:kaftan",
+    "slavicarmory:kaftan_boots",
+    "slavicarmory:yushman_chestplate",
+    "slavicarmory:gilded_yushman_chestplate",
+    "slavicarmory:rus_chainmail_chestplate",
+    "slavicarmory:bahteretz_chestplate",
+    "slavicarmory:bahteretz_boots",
+    "slavicarmory:gilded_bahteretz_chestplate",
+    "slavicarmory:kuyak_chestplate",
+    "slavicarmory:lamellar_mail_chestplate",
+    "slavicarmory:gilded_lamellar_mail_chestplate",
+    "slavicarmory:rus_heavy_lamellar_chestplate",
+    "slavicarmory:rus_heavy_lamellar_boots",
+    "slavicarmory:gilded_rus_heavy_lamellar_chestplate",
+    "slavicarmory:gilded_rus_heavy_lamellar_boots",
+    "slavicarmory:shapka",
+    "slavicarmory:rus_gambeson",
+    "slavicarmory:rus_gambeson_boots",
+    "slavicarmory:varangian_bra_decoration",
+    "slavicarmory:belt_decoration"
+  ]
+}
